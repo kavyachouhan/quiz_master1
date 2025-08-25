@@ -1,0 +1,13 @@
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+}
+
+main {
+  flex: 1 0 auto;
+}
